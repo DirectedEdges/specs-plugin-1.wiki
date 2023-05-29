@@ -1,4 +1,4 @@
-The EightShapes Specs plugin offers a premium feature that formats attributes as tokens managed by the [Tokens Studio for Figma](https://docs.tokens.studio/) plugin available in the [Figma Community](https://www.figma.com/community/plugin/843461159747178978/Tokens-Studio-for-Figma-(Figma-Tokens)). Tokens are replaced in all three sections: Anatomy, Properties, and Layout and Spacing.
+The EightShapes Specs plugin Pro upgrade formats attributes as tokens managed by the [Tokens Studio for Figma](https://docs.tokens.studio/) plugin available in the [Figma Community](https://www.figma.com/community/plugin/843461159747178978/Tokens-Studio-for-Figma-(Figma-Tokens)).
 
 ## Examples
 
@@ -19,7 +19,12 @@ To display Tokens Studio tokens:
 5. Click on the Create Specs button.
 6. View results
 
-## Supported attributes
+## Details
+
+* Tokens are replaced in all three sections: Anatomy, Properties, and Layout and Spacing.
+* Tokens, when detected, are favored over both hardcoded attribute values as well as Figma styles for color, text and effects.
+
+### Supported attributes
 
 Relative to Tokens Studio's [available properties](https://github.com/tokens-studio/figma-plugin/blob/main/src/constants/Properties.ts), the EightShapes Specs plugin currently supports the following attributes:
 
