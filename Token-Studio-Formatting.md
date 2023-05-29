@@ -15,43 +15,41 @@ To display Tokens Studio tokens:
 
 The EightShapes Specs plugin currently supports the following attributes:
 
-'backgroundBlur'
-'borderRadiusBottomLeft'
-'borderRadiusBottomRight'
-'borderRadius'
-'boxShadow'
-'fill'
-'fontFamilies'
-'fontSizes'
-'height'
-'horizontalResizing'
-'boxShadow'
-'itemSpacing'
-'lineHeights'
-'layerBlur'
-'layoutAlignment'
-'layoutDirection'
-'letterSpacing'
-'opacity'
-'spacing'
-'paddingTop'
-'paddingBottom'
-'paddingLeft'
-'paddingRight'
-'paragraphIndent'
-'paragraphSpacing'
-'exclude'
-'borderWidthBottom'
-'borderWidthLeft'
-'borderWidthRight'
-'borderColor'
-'borderWidthTop'
-'borderWidth'
-'textAlignHorizontal'
-'textCase'
-'textDecoration'
-'typography'
-'borderRadiusTopLeft'
-'borderRadiusTopRight'
-'verticalResizing'
-'width' 
+| 'backgroundBlur' |
+| 'borderColor' |
+| 'borderRadius' |
+| 'borderRadiusBottomLeft' |
+| 'borderRadiusBottomRight' |
+| 'borderRadiusTopLeft' |
+| 'borderRadiusTopRight' |
+| 'borderWidth' |
+| 'borderWidthBottom' |
+| 'borderWidthLeft' |
+| 'borderWidthRight' |
+| 'borderWidthTop' |
+| 'boxShadow' |
+| 'fill' |
+| 'fontFamilies' |
+| 'fontSizes' |
+| 'height' |
+| 'horizontalResizing' |
+| 'itemSpacing' |
+| 'lineHeights' |
+| 'layerBlur' |
+| 'layoutAlignment' |
+| 'layoutDirection' |
+| 'letterSpacing' |
+| 'opacity' |
+| 'paddingTop' |
+| 'paddingBottom' |
+| 'paddingLeft' |
+| 'paddingRight' |
+| 'paragraphIndent' |
+| 'paragraphSpacing' |
+| 'spacing' |
+| 'textAlignHorizontal' |
+| 'textCase' |
+| 'textDecoration' |
+| 'typography' |
+| 'verticalResizing' |
+| 'width' |
