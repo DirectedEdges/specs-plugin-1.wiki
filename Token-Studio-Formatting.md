@@ -13,7 +13,7 @@ To display Tokens Studio tokens:
 
 ## Supported attributes
 
-The EightShapes Specs plugin currently supports the following attributes:
+Relative to Tokens Studio's [available properties](https://github.com/tokens-studio/figma-plugin/blob/main/src/constants/Properties.ts), the EightShapes Specs plugin currently supports the following attributes:
 
 * `backgroundBlur`
 * `borderColor`
@@ -52,4 +52,9 @@ The EightShapes Specs plugin currently supports the following attributes:
 * `textDecoration`
 * `typography`
 * `verticalResizing`
-* `width` 
+* `width`
+
+The following properties are not directly supported:
+
+* `dimension` (instead, properties like `itemSpacing` and `paddingTop` are supported directly)
+* `sizing` (instead, `width` and `height` are supported directly)
