@@ -1,5 +1,10 @@
 The EightShapes Specs plugin offers a premium feature that formats attributes as tokens managed by the [Tokens Studio for Figma](https://docs.tokens.studio/) plugin available in the [Figma Community](https://www.figma.com/community/plugin/843461159747178978/Tokens-Studio-for-Figma-(Figma-Tokens)).
 
+## Example
+
+![image](https://github.com/EightShapes/specs-plugin/assets/1165904/45abd1b5-f98e-49b9-84cb-e061db38e4db)
+Comparison of basic attribute output (on the left) with Token Studio tokens (on the right)
+
 ## Getting started
 
 To display Tokens Studio tokens:
