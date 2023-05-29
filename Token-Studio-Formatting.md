@@ -56,5 +56,14 @@ Relative to Tokens Studio's [available properties](https://github.com/tokens-stu
 
 The following properties are not directly supported:
 
-* `dimension` (instead, properties like `itemSpacing` and `paddingTop` are supported directly)
-* `sizing` (instead, `width` and `height` are supported directly)
+* `alpha` (the `a` of `rgba` values)
+* `asset`
+* `border` (instead, refer to more specific border properties)
+* `composition`
+* `description`
+* `dimension` (instead, refer to `itemSpacing` and `paddingTop`)
+* `fontWeights`
+* `horizontalPadding` (instead, refer to `paddingLeft`)
+* `sizing` (instead, refer to `width` and `height`)
+* `verticalPadding` (instead, refer to `paddingTop`)
+* `visibility`
