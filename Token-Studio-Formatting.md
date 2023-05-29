@@ -1,1 +1,57 @@
 The EightShapes Specs plugin offers a premium feature that formats attributes as tokens managed by the [Tokens Studio for Figma](https://docs.tokens.studio/) plugin available in the [Figma Community](https://www.figma.com/community/plugin/843461159747178978/Tokens-Studio-for-Figma-(Figma-Tokens)).
+
+## Getting started
+
+To display Tokens Studio tokens:
+
+1. Open the EightShapes Specs plugin.
+2. Click on the Upgrade button.
+3. Checkout to subscribe to EightShapes Specs plugin Pro.
+4. Select one or more items to which Tokens Studio tokens have been applied.
+5. Click on the Create Specs button.
+6. View results
+
+## Supported attributes
+
+The EightShapes Specs plugin currently supports the following attributes:
+
+'backgroundBlur'
+'borderRadiusBottomLeft'
+'borderRadiusBottomRight'
+'borderRadius'
+'boxShadow'
+'fill'
+'fontFamilies'
+'fontSizes'
+'height'
+'horizontalResizing'
+'boxShadow'
+'itemSpacing'
+'lineHeights'
+'layerBlur'
+'layoutAlignment'
+'layoutDirection'
+'letterSpacing'
+'opacity'
+'spacing'
+'paddingTop'
+'paddingBottom'
+'paddingLeft'
+'paddingRight'
+'paragraphIndent'
+'paragraphSpacing'
+'exclude'
+'borderWidthBottom'
+'borderWidthLeft'
+'borderWidthRight'
+'borderColor'
+'borderWidthTop'
+'borderWidth'
+'textAlignHorizontal'
+'textCase'
+'textDecoration'
+'typography'
+'borderRadiusTopLeft'
+'borderRadiusTopRight'
+'verticalResizing'
+'width' 
