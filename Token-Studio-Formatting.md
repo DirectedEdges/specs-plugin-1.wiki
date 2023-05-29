@@ -14,42 +14,41 @@ To display Tokens Studio tokens:
 ## Supported attributes
 
 The EightShapes Specs plugin currently supports the following attributes:
-
-| 'backgroundBlur' |
-| 'borderColor' |
-| 'borderRadius' |
-| 'borderRadiusBottomLeft' |
-| 'borderRadiusBottomRight' |
-| 'borderRadiusTopLeft' |
-| 'borderRadiusTopRight' |
-| 'borderWidth' |
-| 'borderWidthBottom' |
-| 'borderWidthLeft' |
-| 'borderWidthRight' |
-| 'borderWidthTop' |
-| 'boxShadow' |
-| 'fill' |
-| 'fontFamilies' |
-| 'fontSizes' |
-| 'height' |
-| 'horizontalResizing' |
-| 'itemSpacing' |
-| 'lineHeights' |
-| 'layerBlur' |
-| 'layoutAlignment' |
-| 'layoutDirection' |
-| 'letterSpacing' |
-| 'opacity' |
-| 'paddingTop' |
-| 'paddingBottom' |
-| 'paddingLeft' |
-| 'paddingRight' |
-| 'paragraphIndent' |
-| 'paragraphSpacing' |
-| 'spacing' |
-| 'textAlignHorizontal' |
-| 'textCase' |
-| 'textDecoration' |
-| 'typography' |
-| 'verticalResizing' |
-| 'width' |
+* 'backgroundBlur'
+* 'borderColor'
+* 'borderRadius'
+* 'borderRadiusBottomLeft'
+* 'borderRadiusBottomRight'
+* 'borderRadiusTopLeft'
+* 'borderRadiusTopRight'
+* 'borderWidth'
+* 'borderWidthBottom'
+* 'borderWidthLeft'
+* 'borderWidthRight'
+* 'borderWidthTop'
+* 'boxShadow'
+* 'fill'
+* 'fontFamilies'
+* 'fontSizes'
+* 'height'
+* 'horizontalResizing'
+* 'itemSpacing'
+* 'lineHeights'
+* 'layerBlur'
+* 'layoutAlignment'
+* 'layoutDirection'
+* 'letterSpacing'
+* 'opacity'
+* 'paddingTop'
+* 'paddingBottom'
+* 'paddingLeft'
+* 'paddingRight'
+* 'paragraphIndent'
+* 'paragraphSpacing'
+* 'spacing'
+* 'textAlignHorizontal'
+* 'textCase'
+* 'textDecoration'
+* 'typography'
+* 'verticalResizing'
+* 'width' 
