@@ -5,7 +5,7 @@ The EightShapes Specs plugin Pro upgrade formats attributes as tokens managed by
 ![image](https://github.com/EightShapes/specs-plugin/assets/1165904/a89e94e6-28ad-440d-bc28-da3988a26df8)
 Comparing Anatomy attributes of basic outputs (on the left) versus Token Studio tokens (on the right)
 
-![image](https://github.com/EightShapes/specs-plugin/assets/1165904/b07934d8-2876-4e5a-930d-b03c49cfa3ee)
+![image](https://github.com/EightShapes/specs-plugin/assets/1165904/edba0906-312e-44eb-9e7b-8eac878fbe30)
 Comparing Layout and spacing attributes of basic outputs (on the left) versus with Token Studio tokens (on the right)
 
 ## Getting started
