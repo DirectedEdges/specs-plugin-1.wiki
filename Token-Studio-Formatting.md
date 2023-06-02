@@ -88,8 +88,8 @@ The following attributes to which Token Studio tokens can be applied are not det
 * `Description`
 * `Dimension`, as applied to:
   * `Sizing` > `All`, which sets both height and width simultaneously such that neither is detected.
-  * `Border width`, when all sides (`Top`, `Bottom`, `Left` and `Right`) resolve to the same value, such as 8px. In this case, Figma does not return a `Mixed` value even though there are separate tokens applied by Tokens Studio.
-  * `Border radius`, when all corners (`Top left`, `Bottom left`, `Top right` and `Bottom right`) resolve to the same value, such as 8px. In this case, Figma does not return a `Mixed` value even though there are separate tokens applied by Tokens Studio.
+  * `Border width`, when all sides (`Top`, `Bottom`, `Left` and `Right`) are individually set and resolve to the same value, such as 8px. In this case, Figma does not return a `Mixed` value even though there are separate tokens applied by Tokens Studio.
+  * `Border radius`, when all corners (`Top left`, `Bottom left`, `Top right` and `Bottom right`) are individually set resolve to the same value, such as 8px. In this case, Figma does not return a `Mixed` value even though there are separate tokens applied by Tokens Studio.
 * `Font weight`
 * `Sizing`, as applied as:
   * `Sizing` > `All`, which sets both height and width simultaneously such that neither is detected.
