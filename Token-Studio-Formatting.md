@@ -24,6 +24,8 @@ To display Tokens Studio tokens:
 * Tokens are replaced in all three sections: Anatomy, Properties, and Layout and Spacing.
 * Tokens, when detected, are favored over both hardcoded attribute values as well as Figma styles for color, text and effects.
 
+## Attribute support
+
 ### Supported attributes
 
 Relative to Tokens Studio's [available properties](https://github.com/tokens-studio/figma-plugin/blob/main/src/constants/Properties.ts), the EightShapes Specs plugin currently supports the following attributes:
@@ -41,6 +43,11 @@ Relative to Tokens Studio's [available properties](https://github.com/tokens-stu
 * `borderWidthRight`
 * `borderWidthTop`
 * `boxShadow`
+* `dimension`, as applied to:
+  * `Spacing` > `Gap`, `All`, `Left`, `Right`, `Bottom`, `Top`
+  * `Sizing` > `Height`, `Width`
+  * `Border Radius` > `All`, `Top`, `Bottom`, `Right`, `Left`
+  * `Border Weight` > `All`, `Top`, `Bottom`, `Right`, `Left`
 * `fill`
 * `fontFamilies`
 * `fontSizes`
@@ -67,14 +74,19 @@ Relative to Tokens Studio's [available properties](https://github.com/tokens-stu
 * `verticalResizing`
 * `width`
 
-The following properties are not directly supported:
+### Not supported
+
+The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin:
 
 * `alpha` (the `a` of `rgba` values)
 * `asset`
-* `border` (instead, refer to more specific border properties)
+* `border` as a composite of `borderColor`, `borderWidth` and `borderStyle`
 * `composition`
 * `description`
-* `dimension` (instead, refer to `itemSpacing` and `paddingTop`)
+* `dimension`, as applied to:
+  * `Sizing` > `All`
+  * `Border radius`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
+  * `Border width`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
 * `fontWeights`
 * `horizontalPadding` (instead, refer to `paddingLeft`)
 * `sizing` (instead, refer to `width` and `height`)
