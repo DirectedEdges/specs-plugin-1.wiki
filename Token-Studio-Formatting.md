@@ -30,65 +30,67 @@ To display Tokens Studio tokens:
 
 Relative to Tokens Studio's [available properties](https://github.com/tokens-studio/figma-plugin/blob/main/src/constants/Properties.ts), the EightShapes Specs plugin currently supports the following attributes:
 
-* `backgroundBlur`
-* `borderColor`
-* `borderRadius`
-* `borderRadiusBottomLeft`
-* `borderRadiusBottomRight`
-* `borderRadiusTopLeft`
-* `borderRadiusTopRight`
-* `borderWidth`
-* `borderWidthBottom`
-* `borderWidthLeft`
-* `borderWidthRight`
-* `borderWidthTop`
-* `boxShadow`
-* `dimension`, as applied to:
+* `Background blur`
+* `Border color`
+* `Border radius`
+* `Border radius bottom left`
+* `Border radius bottom right`
+* `Border radius top left`
+* `Border radius top right`
+* `Border width`
+* `Border width bottom`
+* `Border width left`
+* `Border width right`
+* `Border width top`
+* `Box shadow`
+* `Dimension`, as applied to:
   * `Spacing` > `Gap`, `All`, `Left`, `Right`, `Bottom`, `Top`
   * `Sizing` > `Height`, `Width`
   * `Border Radius` > `All`, `Top`, `Bottom`, `Right`, `Left`
   * `Border Weight` > `All`, `Top`, `Bottom`, `Right`, `Left`
-* `fill`
-* `fontFamilies`
-* `fontSizes`
-* `height`
-* `horizontalResizing`
-* `itemSpacing`
-* `lineHeights`
-* `layerBlur`
-* `layoutAlignment`
-* `layoutDirection`
-* `letterSpacing`
-* `opacity`
-* `paddingTop`
-* `paddingBottom`
-* `paddingLeft`
-* `paddingRight`
-* `paragraphIndent`
-* `paragraphSpacing`
-* `spacing`
-* `textAlignHorizontal`
-* `textCase`
-* `textDecoration`
-* `typography`
-* `verticalResizing`
-* `width`
+  * `Background blur`
+* `Fill`
+* `Font family`
+* `Font size`
+* `Height`
+* `Horizontal resizing`
+* `Item spacing` (in Token Studio, `Gap`)
+* `Line height`
+* `Layer blur`
+* `Layout alignment`
+* `Layout direction`
+* `Letter spacing`
+* `Opacity`
+* `Padding top`
+* `Padding bottom`
+* `Padding left`
+* `Padding right`
+* `Paragraph indent`
+* `Paragraph spacing`
+* `Sizing`, as applied to:
+  * `Sizing` > `Height`, `Width`
+* `Spacing`
+* `Text align horizontal`
+* `Text case`
+* `Text decoration`
+* `Typography`
+* `Vertical resizing`
+* `Width`
 
 ### Not supported
 
 The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin:
 
-* `alpha` (the `a` of `rgba` values)
-* `asset`
-* `border` as a composite of `borderColor`, `borderWidth` and `borderStyle`
-* `composition`
-* `description`
-* `dimension`, as applied to:
+* `Alpha` (the `a` of `rgba` values)
+* `Asset`
+* `Border` as a composite of `borderColor`, `borderWidth` and `borderStyle`
+* `Composition`
+* `Description`
+* `Dimension`, as applied to:
   * `Sizing` > `All`
   * `Border radius`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
   * `Border width`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
-* `fontWeights`
-* `horizontalPadding` (instead, refer to `paddingLeft`)
-* `sizing` (instead, refer to `width` and `height`)
-* `verticalPadding` (instead, refer to `paddingTop`)
-* `visibility`
+* `Font weight`
+* `Sizing`, as applied as:
+  * `Sizing` > `All`. This applies space to both height and width simultaneously, and neither will be detected.
+* `Visibility`
