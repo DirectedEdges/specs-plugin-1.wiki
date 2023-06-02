@@ -79,7 +79,7 @@ Relative to Tokens Studio's [available properties](https://github.com/tokens-stu
 
 ### Not supported
 
-The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin:
+The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin, and future support is not planned.
 
 * `Alpha` (the `a` of `rgba` values)
 * `Asset`
@@ -87,10 +87,9 @@ The following attributes to which Token Studio tokens can be applied are not det
 * `Composition`
 * `Description`
 * `Dimension`, as applied to:
-  * `Sizing` > `All`
-  * `Border radius`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
-  * `Border width`, when applied to `Top`, `Bottom`, `Left` and `Right` set simultaneously to the same value
+  * `Sizing` > `All`, which sets both height and width simultaneously such that neither is detected.
+  * `Border width` and `Border radius`, when either resolve all sides (`Top`, `Bottom`, `Left` and `Right`) to the same value. In this case, Figma does not indicate a `Mixed` value even though there are separate tokens applied by Tokens Studio.
 * `Font weight`
 * `Sizing`, as applied as:
-  * `Sizing` > `All`. This applies space to both height and width simultaneously, and neither will be detected.
+  * `Sizing` > `All`, which sets both height and width simultaneously such that neither is detected.
 * `Visibility`
