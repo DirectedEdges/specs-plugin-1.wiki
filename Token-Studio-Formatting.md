@@ -85,10 +85,10 @@ The following attributes to which Token Studio tokens can be applied are not det
 * `Asset`
 * `Border` as a composite of `borderColor`, `borderWidth` and `borderStyle`
 * `Composition` is not supported, due to:
-  * Simply showing `Composition` when present is under consideration, but would run counter to expectations of how attributes are shown baed on layer comparisons across variants and options for all other attributes.
-  * Custom `Composition` is neither supported by existing native Figma capabilities nor indicated on Figma's near-term roadmap.
   * `Composition` can be applied to a layer simultaneously with other Tokens Studio values (like `Fill` color), and Tokens Studio API returns both tokens as validly applied. To deconflict and determine which token "wins" would be complicated and computationally expensive.
-  * `Composition` (which can combine attributes like `Fill`, `Border width left`, `Corner radius` and `Padding top`) would require decomposition into distinct attributes to jointly and individually be compared across all layers, options, props and anatomy elements compared by the specs plugin. Implementation complicatedness and computational cost (1,000s of potential per run) carry significant risk to performance and stability compared to benefit and relative priority of other potential plugin features at this time.
+  * `Composition` (which can combine attributes like `Fill`, `Border width left`, `Corner radius` and `Padding top`) would require decomposition into distinct attributes to jointly and individually be compared across all layers, options, props and anatomy elements compared by the specs plugin. Implementation complicatedness and computational cost (1,000s of potential per run) carry significant risk to EightShapes Specs plugin performance and stability compared to benefit and relative priority of other potential plugin features at this time.
+  * Simply showing `Composition` when present is under consideration, but would run counter to expectations of how attributes are shown based on layer differences across variants. Since it's impossible (for now) to deconflict a `Composition` with other attributes, it could result in misleading displays.
+  * Custom `Composition` is neither supported by existing native Figma capabilities nor indicated on Figma's near-term roadmap.
 * `Description`
 * `Dimension`, as applied to:
   * `Sizing` > `All`, which sets both height and width simultaneously such that neither is detected.
