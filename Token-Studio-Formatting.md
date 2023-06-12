@@ -79,7 +79,7 @@ Relative to Tokens Studio's [available properties](https://github.com/tokens-stu
 
 ### Not supported
 
-The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin, and future support is not planned.
+The following attributes to which Token Studio tokens can be applied are not detected by the EightShapes Plugin.
 
 * `Alpha` (the `a` of `rgba` values)
 * `Asset`
